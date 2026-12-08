@@ -43,6 +43,19 @@ class CachePrefetchTest {
     }
 
     @Test
+    void aGenerationNoNewerThanTheOneChosenDoesNotReplaceIt() throws IOException {
+        // A tie, so whichever order the file system lists the two in (it differs between machines), the second is
+        // never newer than the first.
+        CacheDir.adopt(root);
+        store("aaaaaaaaaaaaaaaa", "a", 10, 5_000);
+        store("bbbbbbbbbbbbbbbb", "b", 10, 5_000);
+        CachePrefetch p = CachePrefetch.read(root, CachePrefetch.BUDGET_BYTES);
+        assertNotNull(p);
+        assertEquals(CacheDir.generations(root).get(0), p.generation(), "the first one listed is kept");
+        assertEquals(1, p.stats().entries());
+    }
+
+    @Test
     void anEntryIsHandedOverOnceAndReleaseLetsGoOfTheRest() throws IOException {
         CacheDir.adopt(root);
         Path gen = root.resolve("cccccccccccccccc");
