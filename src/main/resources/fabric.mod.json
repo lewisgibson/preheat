@@ -5,7 +5,7 @@
     "name": "Preheat",
     "description": "Cuts the freeze at portals with Iris shaders by preparing every dimension ahead of time",
     "authors": ["Lewis Gibson"],
-    "license": "LGPL-3.0-only",
+    "license": "GPL-3.0-only",
     "icon": "assets/preheat/icon.png",
     "environment": "client",
     "mixins": ["preheat.mixins.json"],

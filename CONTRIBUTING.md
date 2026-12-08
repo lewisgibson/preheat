@@ -80,4 +80,4 @@ CI runs the build, the script tests, Prettier, actionlint, shellcheck and gitlea
 
 A pull request does not change the version. The maintainer bumps `mod_version` and writes the changelog entry when a release is cut, as described in [releasing](docs/releasing.md).
 
-Contributions use the project's [LGPL-3.0-only licence](LICENSE).
+Contributions use the project's [GPL-3.0-only licence](LICENSE).
