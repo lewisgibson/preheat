@@ -11,7 +11,7 @@ Preheat is published on GitHub Releases and Modrinth. Each release has one jar p
 
 Both jars contain `fabric.mod.json` and `META-INF/neoforge.mods.toml`. The 26.2 jar is derived from the 26.3 build by `src/relocate/`, which maps the renamed OpenGL packages back to their 26.2 names.
 
-Release jars contain no bundled third-party code. They include the licence texts as `LICENSE_preheat`, `COPYING_preheat` and `COPYING.LESSER_preheat`. See [third-party notices](../THIRD-PARTY-NOTICES.txt).
+Release jars contain no bundled third-party code. They include the licence text as `LICENSE_preheat`. See [third-party notices](../THIRD-PARTY-NOTICES.txt).
 
 Preheat is client-side. Fabric's metadata prevents it loading on a dedicated server. NeoForge can load the jar on a server, but Preheat applies no features and produces no Preheat startup log there.
 

@@ -13,7 +13,7 @@
 | Client environment       | Required                                                                                |
 | Server environment       | Unsupported                                                                             |
 | Categories               | Optimization, Utility                                                                   |
-| Licence                  | LGPL-3.0-only                                                                           |
+| Licence                  | GPL-3.0-only                                                                            |
 | Source                   | https://github.com/lewisgibson/preheat                                                  |
 | Issues                   | https://github.com/lewisgibson/preheat/issues                                           |
 | Wiki                     | https://github.com/lewisgibson/preheat/tree/main/docs                                   |
@@ -70,4 +70,4 @@ Untick every dimension and **Modded Dimensions** to switch Preheat off. Modpack 
 
 Read the [FAQ](https://github.com/lewisgibson/preheat/blob/main/docs/faq.md) or [troubleshooting](https://github.com/lewisgibson/preheat/blob/main/docs/troubleshooting.md). Bug reports, source code and release notes are on [GitHub](https://github.com/lewisgibson/preheat).
 
-This is an unofficial, community mod. It is not affiliated with, authorised by, or endorsed by Iris, Sodium or Mojang. It is released under LGPL-3.0-only. Screenshots use [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined) by EminGT.
+This is an unofficial, community mod. It is not affiliated with, authorised by, or endorsed by Iris, Sodium or Mojang. It is released under GPL-3.0-only. Screenshots use [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined) by EminGT.

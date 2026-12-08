@@ -174,9 +174,6 @@ val targetJars = targets.map { t ->
         exclude("com/lewisgibson/preheat/mixin/**/package-info.class")
         from(resources)
         from("LICENSE") { rename { "LICENSE_preheat" } }
-        // The LGPL is the GPL's additional permissions: both texts ship with the jar.
-        from("COPYING") { rename { "COPYING_preheat" } }
-        from("COPYING.LESSER") { rename { "COPYING.LESSER_preheat" } }
         manifest {
             attributes("Implementation-Title" to "Preheat", "Implementation-Version" to "$modVersion+mc${t.minecraft}")
         }

@@ -1,7 +1,7 @@
 <img src="docs/images/banner.png" alt="Preheat" width="100%">
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-LGPL--3.0-blue.svg" alt="LGPL-3.0 licence"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0--only-blue.svg" alt="GPL-3.0-only licence"></a>
   <a href="https://github.com/lewisgibson/preheat/releases/latest"><img src="https://img.shields.io/github/v/release/lewisgibson/preheat?sort=semver" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Minecraft-26.2%20%7C%2026.3-62b47a" alt="Minecraft 26.2 and 26.3">
   <img src="https://img.shields.io/badge/Loader-Fabric%20%7C%20NeoForge-dbb37a" alt="Fabric and NeoForge">
@@ -69,4 +69,4 @@ Issues and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explain
 
 ## License
 
-[LGPL-3.0-only](LICENSE), the same licence as Iris. The jars contain only Preheat's own code; see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+[GPL-3.0-only](LICENSE), the same licence as our Paper plugins. The jars contain only Preheat's own code; see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).

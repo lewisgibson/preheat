@@ -1,7 +1,7 @@
 # The same test-only driver on NeoForge (the lab's NeoForge client); no entry point, only its mixins.
 modLoader = "javafml"
 loaderVersion = "[4,)"
-license = "LGPL-3.0-only"
+license = "GPL-3.0-only"
 
 [[mods]]
 modId = "preheat_testmod"

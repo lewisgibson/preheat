@@ -1,6 +1,6 @@
 Third-party notices
 
-Preheat is licensed under the GNU Lesser General Public License, version 3 only. See LICENSE, COPYING.LESSER and COPYING.
+Preheat is licensed under the GNU General Public License, version 3 only. See LICENSE.
 
 The release jars contain Preheat's code and resources, with no bundled third-party code. Minecraft, Iris, Sodium, Distant Horizons and Mod Menu are separate components. Preheat compiles against their jars but does not redistribute them.
 
