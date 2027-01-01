@@ -3,7 +3,7 @@
 
 [versions]
 asm = "9.11.1"
-errorprone = "2.53.0"
+errorprone = "2.54.0"
 errorprone-plugin = "5.2.0"
 jacoco = "0.8.15"
 jspecify = "1.0.1"
